@@ -1,0 +1,15 @@
+                    Internet
+                        |
+              Elastic Load Balancer
+                        |
+               Auto Scaling Group
+                        |
+      --------------------------------
+      |                              |
+   EC2 Instance                  EC2 Instance
+                |
+          Launch Template
+                |
+          Security Group
+                |
+               VPC
